@@ -1,13 +1,13 @@
 cask "quotabubble" do
-  version "0.4.0"
+  version "0.4.1"
 
   on_arm do
-    sha256 "a6e8d1b619a16fabb86036b2770b901db08038b8d082a55c81219bde6a674078"
+    sha256 "024c1a659eb1b3b9222c7dfd6d31a8402521ebdb939989968945697c145af710"
     url "https://github.com/izzet/quotabubble/releases/download/v#{version}/QuotaBubble-macos-arm64.dmg"
   end
 
   on_intel do
-    sha256 "d3664e701bdb0e16d8a618ec365b5e444dc74a4907b33a33b4744fb9c2f97357"
+    sha256 "db90c079487c99a82eba372a0d4e320d6832d6da28d412bfdc195e17bbd8daa0"
     url "https://github.com/izzet/quotabubble/releases/download/v#{version}/QuotaBubble-macos-x64.dmg"
   end
 
