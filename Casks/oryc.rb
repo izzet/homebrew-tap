@@ -1,9 +1,9 @@
 cask "oryc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.0"
-  sha256 arm:   "c01490e79631fce3387f865637e5aae86571ffd690a2c55c0b3ecc013d2e595a",
-         intel: "35e032e8cfad5e2db142ce81f4b99e5601695f4e3b1d5b7fa6934e275bf9d604"
+  version "0.5.0"
+  sha256 arm:   "fabfbd21ecefd24d45b45b4f4aaf1b8eecc90452a59220b2ebcbe3f4c20bcf81",
+         intel: "a1ab71facf1a33721c7f1e68a513bc05aaf66f56b18efe38d692e8eb1e8aad22"
 
   url "https://github.com/izzet/oryc/releases/download/v#{version}/Oryc-macos-#{arch}.dmg"
   name "Oryc"
